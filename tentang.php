@@ -599,7 +599,7 @@
     
     <div class="border-t border-gray-800 pt-6 sm:pt-8">
       <div class="flex flex-col md:flex-row justify-between items-center text-gray-400 text-xs sm:text-sm space-y-4 md:space-y-0">
-        <p class="text-center md:text-left">&copy; 2024 Natera Properti. All Rights Reserved.</p>
+        <p class="text-center md:text-left">&copy; 2026 Natera Properti. All Rights Reserved.</p>
         <div class="flex flex-wrap justify-center gap-4 sm:gap-6">
           <a href="#" class="hover:text-white transition">Privacy Policy</a>
           <a href="#" class="hover:text-white transition">Terms of Service</a>

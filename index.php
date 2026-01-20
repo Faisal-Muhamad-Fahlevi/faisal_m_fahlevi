@@ -441,7 +441,7 @@ function formatRupiah($angka) {
       </div>
     </div>
     <div class="border-t border-gray-800 pt-6 sm:pt-8 text-center text-gray-400 text-xs sm:text-sm">
-      <p>&copy; 2024 Natera Properti. All Rights Reserved.</p>
+      <p>&copy; 2026 Natera Properti. All Rights Reserved.</p>
     </div>
   </div>
 </footer>
